@@ -26,3 +26,24 @@ test('revising a response replaces it and does not increase the count',()=>{
   const responses=[1];assert.deepEqual(score(responses)[0],{balance:50,n:1});
   responses[0]=-1;assert.deepEqual(score(responses)[0],{balance:-50,n:1});
 });
+
+const {matchProfiles,PROFILES}=require('./profiles.js');
+const asScores = vector => vector.map(balance=>({balance,n:6}));
+test('profile vectors cover all seven axes and each identifies its own nearest match',()=>{
+  for(const [name,,vector] of PROFILES){
+    assert.equal(vector.length,7);
+    assert.equal(matchProfiles(asScores(vector)).ranked[0].name,name);
+  }
+});
+test('a socially liberal and pro-welfare pattern can match outside conservatism',()=>{
+  const r=matchProfiles(asScores([-56,-22,-88,-72,-12,-43,84]));
+  assert.equal(r.state,'clear');
+  assert.equal(r.ranked[0].name,'Social liberal');
+});
+test('missing, centered, near-tied and distant patterns are distinguished',()=>{
+  assert.equal(matchProfiles(asScores([0,0,0,0,0,0,0])).state,'centered');
+  assert.equal(matchProfiles(asScores([100,100,100,100])).state,'insufficient');
+  const a=PROFILES[1][2], b=PROFILES[2][2];
+  assert.equal(matchProfiles(asScores(a.map((v,i)=>(v+b[i])/2))).state,'close');
+  assert.equal(matchProfiles(asScores([100,-100,-100,100,-100,100,-100])).state,'distant');
+});

@@ -58,12 +58,41 @@ if (typeof document !== 'undefined') {
     el('skip').textContent=answers[position]===null ? 'Skip again' : 'Skip question';
     jumpTop(el('statement'));
   }
+  function renderAlignment(scores) {
+    const panel=el('alignment');
+    panel.replaceChildren();
+    const result=globalThis.matchProfiles(scores);
+    add(panel,'p','POLITICAL ALIGNMENT','eyebrow');
+    if(!result.ranked) {
+      add(panel,'h2',result.state==='insufficient'?'Not enough answers for a match':'No clear alignment');
+      add(panel,'p',result.state==='insufficient'?'Answer at least 21 questions across five or more axes, with at least three on each axis counted.':'Your answers cluster near the middle of the measured axes. A single label would overstate the result.');
+      return '';
+    }
+    const [first,second]=result.ranked;
+    let head=first.name;
+    if(result.state==='close') head=first.name+' / '+second.name;
+    if(result.state==='distant') head='No close match';
+    add(panel,'h2',head);
+    add(panel,'p',result.state==='clear'?first.description:
+      result.state==='close'?'These two profiles are nearly tied. '+first.description+' '+second.description:
+      'None of the profiles is close to your combination of views. '+first.name+' is the nearest comparison.');
+    const more=add(panel,'details');
+    add(more,'summary','See the three closest profiles');
+    const list=add(more,'ol');
+    result.ranked.forEach(profile=>{
+      const li=add(list,'li');
+      add(li,'strong',profile.name);
+      add(li,'span',' — '+profile.description);
+    });
+    return (result.state==='distant'?'Nearest comparison (not a close fit): '+first.name:'Closest alignment: '+head)+'\n';
+  }
   function renderResults() {
     show('results');
     el('bars').replaceChildren(); el('notice').textContent='';
     const scores=score(answers), count=scores.reduce((sum,s)=>sum+s.n,0);
     el('summary').textContent=count ? count+' of '+questions.length+' answered. Each marker shows which way you leaned on that axis.' : 'You skipped every statement, so there’s nothing to score. Review your answers or start over.';
     el('copy').disabled=!count;
+    const alignmentText=renderAlignment(scores);
     const lines=[];
     scores.forEach(({balance,n},i)=>{
       const [title,left,right,description]=axes[i];
@@ -86,7 +115,7 @@ if (typeof document !== 'undefined') {
       add(section,'p',result+' · '+n+'/'+axes[i][4].length+' answered');
       lines.push(title+': '+result+' ('+n+'/'+axes[i][4].length+')');
     });
-    report='Conservative Values — my results\n'+lines.join('\n')+'\n'+location.href.split(/[?#]/)[0];
+    report='Conservative Values — my results\n'+alignmentText+lines.join('\n')+'\n'+location.href.split(/[?#]/)[0];
     jumpTop(el('results-heading'));
   }
   axes.forEach(([title,left,right])=>{const li=add(el('axes'),'li');add(li,'b',title); add(li,'span',left+' / '+right);});

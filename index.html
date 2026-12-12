@@ -8,7 +8,7 @@
 <title>Conservative Values | The Right, in Seven Dimensions</title>
 <link rel="icon" href="./compass.svg">
 <link rel="stylesheet" href="./style.css">
-<script defer src="./values.js"></script><script defer src="./app.js"></script>
+<script defer src="./values.js"></script><script defer src="./profiles.js"></script><script defer src="./app.js"></script>
 </head>
 <body>
 <div class="shell">
@@ -38,6 +38,7 @@
 <section id="results" hidden aria-labelledby="results-heading">
 <p class="eyebrow">YOUR POLITICAL FIELD GUIDE</p><h1 id="results-heading" tabindex="-1">Your value map</h1>
 <p class="intro" id="summary"></p>
+<div id="alignment" class="alignment"></div>
 <div class="controls result-actions"><button id="copy" class="primary">Copy results</button><button id="review" class="secondary">Review answers</button><button id="again" class="secondary">Start over</button></div>
 <p id="notice" role="status"></p>
 <div id="bars"></div>
@@ -45,7 +46,7 @@
 </main>
 <noscript><p>This quiz needs JavaScript to score answers in your browser.</p></noscript>
 <footer>
-<details><summary>How it works</summary><p>The questions present policy trade-offs, including deliberately hardline positions, without endorsing them. Each answer contributes equally to one axis. Agreement and disagreement are scored from −2 to +2, with the sign flipped for statements pointing the opposite way. Neutral counts as zero; skipped statements don’t count. Scores show the average direction, not the percentage of people who agree. Mixed answers can cancel out.</p><p>Answers stay in this tab and are cleared on reload. The quiz has no analytics or tracking code. Share only if you want to. This is an informal self-assessment, not a validated measure or a test of whether you’re conservative.</p></details>
+<details><summary>How it works</summary><p>The questions present policy trade-offs, including deliberately hardline positions, without endorsing them. Each answer contributes equally to one axis. Agreement and disagreement are scored from −2 to +2, with the sign flipped for statements pointing the opposite way. Neutral counts as zero; skipped statements don’t count. Scores show the average direction, not the percentage of people who agree. Mixed answers can cancel out.</p><p>Answers stay in this tab and are cleared on reload. The quiz has no analytics or tracking code. Share only if you want to. This is an informal self-assessment, not a validated measure or a test of whether you’re conservative. The alignment compares your measured axes to hand-defined profiles. Distance is the root-mean-square score difference; lower is closer. It is not a probability. Some profiles are outside the conservative spectrum, so the quiz doesn’t have to force a conservative label.</p></details>
 <p>Independent project inspired by <a href="https://leftvalues.github.io/">LeftValues</a>. <a href="https://github.com/GowangInc/conservative-values">Source on GitHub</a>.</p>
 </footer>
 </div>
