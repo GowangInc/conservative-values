@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="A forty-two question map of the fault lines within conservative politics.">
+<title>Conservative Values | The Right, in Seven Dimensions</title>
+<link rel="icon" href="./compass.svg">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./values.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="mast"><a class="brand" href="./"><img src="./compass.svg" alt="" width="30" height="30"> Conservative Values</a><span>POLITICAL FIELD GUIDE</span></header>
+<main id="main">
+<section id="home">
+<div class="hero">
+<div class="hero-copy"><p class="eyebrow">THE RIGHT, IN SEVEN DIMENSIONS</p>
+<h1>Where does<br>your right go?</h1>
+<p class="intro">Free markets or industrial power? Private choice or enforced tradition? Follow the fault lines from institutional conservatism to its harder-edged alternatives.</p>
+<button type="button" class="primary" id="start">Start the quiz</button>
+<p class="meta">42 statements <span>·</span> About 6 minutes <span>·</span> No account</p>
+</div>
+<div class="cover" aria-hidden="true"><div class="grid"></div><img src="./compass.svg" alt=""><span>N</span><small>SEVEN AXES / NO SINGLE SCORE</small></div>
+</div>
+<div class="axes"><p class="eyebrow">WHAT IT MEASURES</p><ul id="axes"></ul></div>
+</section>
+<section id="quiz" hidden aria-labelledby="statement">
+<div class="progress-line"><span id="theme" class="eyebrow"></span><span id="count"></span></div>
+<progress id="progress" aria-label="Quiz progress"></progress>
+<div class="panel">
+<h1 id="statement" tabindex="-1"></h1>
+<div id="choices" class="choices" aria-label="Answer options"></div>
+<div class="controls"><button id="back" class="secondary">Previous question</button><button id="skip" class="secondary">Skip question</button></div>
+</div>
+</section>
+<section id="results" hidden aria-labelledby="results-heading">
+<p class="eyebrow">YOUR POLITICAL FIELD GUIDE</p><h1 id="results-heading" tabindex="-1">Your value map</h1>
+<p class="intro" id="summary"></p>
+<div class="controls result-actions"><button id="copy" class="primary">Copy results</button><button id="review" class="secondary">Review answers</button><button id="again" class="secondary">Start over</button></div>
+<p id="notice" role="status"></p>
+<div id="bars"></div>
+</section>
+</main>
+<noscript><p>This quiz needs JavaScript to score answers in your browser.</p></noscript>
+<footer>
+<details><summary>How it works</summary><p>The questions present policy trade-offs, including deliberately hardline positions, without endorsing them. Each answer contributes equally to one axis. Agreement and disagreement are scored from −2 to +2, with the sign flipped for statements pointing the opposite way. Neutral counts as zero; skipped statements don’t count. Scores show the average direction, not the percentage of people who agree. Mixed answers can cancel out.</p><p>Answers stay in this tab and are cleared on reload. The quiz has no analytics or tracking code. Share only if you want to. This is an informal self-assessment, not a validated measure or a test of whether you’re conservative.</p></details>
+<p>Independent project inspired by <a href="https://leftvalues.github.io/">LeftValues</a>. <a href="https://github.com/GowangInc/conservative-values">Source on GitHub</a>.</p>
+</footer>
+</div>
+</body>
+</html>
