@@ -23,11 +23,11 @@ globalThis.VALUES = [
       ],
       [
         1,
-        "The executive should be able to restrict peaceful protests near key government buildings for extended periods."
+        "Police should be allowed to clear a peaceful protest blocking a highway without a court order."
       ],
       [
         -1,
-        "Police surveillance of political organizers should require an individual warrant, even during unrest."
+        "Police should need a warrant to search a protester’s phone, even if the protest turns violent."
       ]
     ]
   ],
@@ -39,7 +39,7 @@ globalThis.VALUES = [
     [
       [
         1,
-        "Protecting domestic industries is worth permanent tariffs, even if consumer prices rise."
+        "Put tariffs on imported cars to protect local jobs, even if cars get more expensive."
       ],
       [
         -1,
@@ -51,7 +51,7 @@ globalThis.VALUES = [
       ],
       [
         -1,
-        "Governments should not pick favored industries through subsidies."
+        "The government should end subsidies for domestic farmers, even if some farms go out of business."
       ],
       [
         1,
@@ -71,27 +71,27 @@ globalThis.VALUES = [
     [
       [
         1,
-        "Civil marriage law should reflect inherited religious teachings, even for citizens who do not share those beliefs."
+        "Abortion should be illegal in most cases."
       ],
       [
         -1,
-        "Consenting adults should be legally free to form households that depart from traditional family norms."
+        "Transgender girls should be allowed to compete in girls’ school sports."
       ],
       [
         1,
-        "Public schools should lead students in observances drawn from the country’s dominant religious tradition."
+        "Public schools should be allowed to start the day with a teacher-led prayer."
       ],
       [
         -1,
-        "The state should not censor lawful art simply because it offends traditional moral beliefs."
+        "Same-sex couples should have the same legal right to marry as opposite-sex couples."
       ],
       [
         1,
-        "The government should be able to deny school accreditation when teaching contradicts officially defined family values."
+        "Public primary schools should need parental permission before giving a lesson on gender identity."
       ],
       [
         -1,
-        "Civil rights should not depend on whether citizens observe the majority’s religious customs."
+        "Adults should be allowed to buy and use marijuana for recreation."
       ]
     ]
   ],
@@ -111,11 +111,11 @@ globalThis.VALUES = [
       ],
       [
         1,
-        "Long-term residents should be denied citizenship unless they demonstrate fluency in the country’s main language, with exemptions only for disability."
+        "Immigrants who are not citizens and have criminal convictions should be deported, even if they have lived here for years."
       ],
       [
         -1,
-        "Public agencies should provide essential services in minority languages when people cannot safely use them otherwise."
+        "Hospitals should provide interpreters for patients who don’t speak the national language."
       ],
       [
         1,
@@ -155,7 +155,7 @@ globalThis.VALUES = [
       ],
       [
         -1,
-        "Stable trade routes justify sustained participation in international maritime patrols."
+        "The navy should help defend allied shipping overseas, even when our own ships are not under threat."
       ]
     ]
   ],
@@ -179,7 +179,7 @@ globalThis.VALUES = [
       ],
       [
         -1,
-        "The same rules for changing election law should apply whether the governing party is popular or unpopular."
+        "A government should not be allowed to change voting rules in the six months before an election."
       ],
       [
         1,
@@ -207,7 +207,7 @@ globalThis.VALUES = [
       ],
       [
         1,
-        "The state should guarantee paid parental leave even for workers whose employers cannot afford it."
+        "New parents should be guaranteed paid leave, even if taxpayers have to cover it."
       ],
       [
         -1,
@@ -219,7 +219,7 @@ globalThis.VALUES = [
       ],
       [
         -1,
-        "A family’s ability to choose private services matters more than building a universal public system."
+        "Parents should be allowed to use the public funding for their child’s education to pay private school tuition instead."
       ]
     ]
   ]

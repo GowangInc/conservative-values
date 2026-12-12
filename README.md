@@ -1,6 +1,6 @@
 # Conservative Values
 
-A browser-only, seven-axis political self-assessment. The quiz includes 42 original statements, ranging from ordinary policy disagreements to pointed questions about concentrated executive power, cultural enforcement, and institutional rupture. It is an informal tool for exploring political trade-offs, not a scientific measure or an endorsement.
+A browser-only, seven-axis political self-assessment. The quiz includes 42 original statements, about executive power, immigration enforcement, schools and sports, abortion, taxes and spending, and other policy divides. It is an informal tool for exploring political trade-offs, not a scientific measure or an endorsement.
 
 The design format was inspired by [LeftValues](https://leftvalues.github.io/) and [8values](https://8values.github.io/). This project does not use their source code, question text, or artwork.
 

@@ -47,3 +47,11 @@ test('missing, centered, near-tied and distant patterns are distinguished',()=>{
   assert.equal(matchProfiles(asScores(a.map((v,i)=>(v+b[i])/2))).state,'close');
   assert.equal(matchProfiles(asScores([100,-100,-100,100,-100,100,-100])).state,'distant');
 });
+test('sports inclusion and deportation point to the intended poles',()=>{
+  const sports=questions.find(q=>q.text.includes('girls’ school sports'));
+  const deportation=questions.find(q=>q.text.includes('criminal convictions should be deported'));
+  assert.equal(sports?.a,2);
+  assert.equal(sports?.direction,-1);
+  assert.equal(deportation?.a,3);
+  assert.equal(deportation?.direction,1);
+});
